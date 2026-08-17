@@ -1,1 +1,0 @@
-Daggers are a cheap weapon that does more damage if you backstab your target
