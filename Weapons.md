@@ -11,3 +11,6 @@ Daggers are of course inspired by TF2 so they deal extra backstab damage to enem
 # Hammers
 More a tool than weapon, hammers are capable of mining a 3x3 area
 
+# Dynamite
+Dynamite is a throwable explosive that can be crafted from and into TNT
+
